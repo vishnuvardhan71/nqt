@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TCS NQT Preparation Tracker</title>
+  <meta name="description" content="Track your TCS NQT preparation syllabus progress. Create and save custom notes, add custom topics, and track section-wise completion percentages.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Dark Header Block -->
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div class="brand" id="app-brand">
+          <div class="brand-icon">
+            <svg stroke="currentColor" fill="none" stroke-width="2" viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" xmlns="http://www.w3.org/2000/svg">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
+            </svg>
+          </div>
+          <div class="brand-title">
+            <h1>TCS NQT Prep Tracker</h1>
+            <p>Your Personal Syllabus Checklist</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    
+    <!-- Overall Combined Progress Card -->
+    <section class="overall-card" id="overall-progress-card">
+      <div class="overall-header">
+        <div class="overall-title">
+          <h2>Overall Preparation Progress</h2>
+          <p>Combined completion status across all curriculum components</p>
+        </div>
+        <span id="overall-percent" class="overall-percentage">0%</span>
+      </div>
+      <div class="progress-track-large">
+        <div id="overall-bar" class="progress-fill-large"></div>
+      </div>
+      <span id="overall-fraction" class="overall-fraction">0 of 0 topics completed</span>
+    </section>
+
+    <!-- Sections Cards Grid -->
+    <section class="section-grid" id="section-cards" aria-label="Course Sections">
+      <!-- Section cards loaded dynamically via JS -->
+    </section>
+
+    <!-- Detail Area -->
+    <section class="details-section" id="details-section">
+      
+      <!-- Search & Filters Toolbar -->
+      <div class="list-controls" id="list-controls">
+        <div class="active-section-label">
+          <h3 id="active-section-title">Quantitative Ability</h3>
+        </div>
+        
+        <div class="search-filter-group">
+          <!-- Plain search input (no background icons) -->
+          <div class="search-wrapper">
+            <input type="text" id="search-input" class="search-input" placeholder="Search topics..." aria-label="Search topics">
+          </div>
+
+          <!-- Filter Tabs -->
+          <div class="filter-tabs" id="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="pending">Pending</button>
+            <button class="filter-btn" data-filter="completed">Completed</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Topics List -->
+      <div class="topics-list" id="topics-list">
+        <!-- Loaded dynamically via JS -->
+      </div>
+
+      <!-- Add Custom Topic Card (Fixed position at the bottom of the active list) -->
+      <div class="custom-topic-card" id="custom-topic-container">
+        <h4>Add Custom Topic</h4>
+        <form class="custom-topic-form" id="custom-topic-form">
+          <input type="text" id="custom-topic-input" class="custom-topic-input" placeholder="Type custom topic name (e.g. Set Theory)..." aria-label="Custom topic name" required>
+          <button type="submit" class="btn-add-custom">Add Topic</button>
+        </form>
+      </div>
+
+    </section>
+
+    <!-- Footer Controls -->
+    <footer>
+      <p class="footer-info">TCS NQT Prep Tracker • Static Web Application • All data saved in local browser storage</p>
+      <button id="reset-btn" class="btn-reset" aria-label="Reset all preparation progress">
+        Reset Progress
+      </button>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
